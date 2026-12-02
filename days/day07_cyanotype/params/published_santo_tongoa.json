@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "day": 7,
+ "technique": "cyanotype",
+ "script": "make_cyanotype_relief.py (published video, Day 7)",
+ "dem": "Copernicus_DEM_30m_Santo_Tongoa_UTM58S.tif",
+ "crs": "EPSG:32758",
+ "window": [
+  681779.81,
+  8118930.0,
+  894930.19,
+  8391000.0
+ ],
+ "layers": {},
+ "params": {
+  "palettes": [
+   "classic"
+  ],
+  "seed": 7,
+  "exposure": 600.0,
+  "sheet_w": 820,
+  "sheet_h": 1024,
+  "sun_az": 315.0,
+  "sun_alt": 40.0,
+  "z_factor": 1.8,
+  "hs_weight": 0.82,
+  "gamma": 1.0,
+  "sea_level": 0.0,
+  "margin": 0.05,
+  "brush": 1.0,
+  "grain": 1.0,
+  "deckle": 1.0,
+  "edge_rough": 1.0,
+  "labels_gpkg": "",
+  "labels_layer": "",
+  "labels_field": "name",
+  "label_suffix": "I.",
+  "label_font": "italic",
+  "label_size": 0.032,
+  "label_side": "right",
+  "label_symbol": "none",
+  "label_scale": "Espiritu Santo=1.3; Malekula=1.2"
+ },
+ "saved": "2026-11-07",
+ "note": "Published 9:16 video: Santo to Tongoa, Vanuatu (Copernicus GLO-30, UTM 58S); the island labels came from a GeoPackage placed by hand (not included): set your own in the main script"
+}

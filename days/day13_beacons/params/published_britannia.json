@@ -1,0 +1,32 @@
+{
+ "format": 1,
+ "day": 13,
+ "technique": "beacons",
+ "script": "make_beacon_chain.py (published video, Day 13)",
+ "dem": "brittania_cop90.tif",
+ "crs": "EPSG:4326",
+ "window": null,
+ "layers": {},
+ "params": {
+  "tower_h": 15.0,
+  "k_refr": 0.13,
+  "clearance_m": 0.0,
+  "fire_cd": 20000.0,
+  "vis_km": 45.0,
+  "e_thr": 2e-07,
+  "max_range_km": null,
+  "cand_radius_m": 1500.0,
+  "corridor_km": 70.0,
+  "min_height_m": 1.0,
+  "los_step_m": 75.0,
+  "guard_m": 200.0,
+  "eps_len": 0.0001,
+  "relay_s": 90.0,
+  "eye_m": 1.7,
+  "max_candidates": 14000,
+  "point_a": "VERCOVICIVM; -2.3305; 55.0135",
+  "point_b": "LONDINIVM; -0.0775; 51.515"
+ },
+ "saved": "2026-11-13",
+ "note": "Published 9:16 video: Copernicus GLO-90 over Britain in WGS84 (not included); from Vercovicium (Housesteads) on Hadrian's Wall to the north-eastern wall of Londinium (Bishopsgate); the frame is around the chain"
+}
