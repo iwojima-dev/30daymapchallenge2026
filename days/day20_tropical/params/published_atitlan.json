@@ -1,0 +1,29 @@
+{
+ "format": 1,
+ "day": 20,
+ "technique": "tropical_inflate",
+ "script": "make_tropical_inflate.py (published video, Day 20)",
+ "dem": "Atitlan_Toliman_SanPedro_CopDEM2024_UTM15N_30m.tif",
+ "crs": "EPSG:32615",
+ "window": [
+  680851.875,
+  1603470.0,
+  709680.0,
+  1639470.0
+ ],
+ "layers": {},
+ "params": {
+  "a_m": 0.0,
+  "n_points": 4500,
+  "r_m": 0.0,
+  "dominance": 0.03,
+  "r_step": 1.035,
+  "hex_tol": 0.12,
+  "honey_keep": 0.97,
+  "minus_in": 0.45,
+  "beam_px": 1.25,
+  "minus_scale": 0.6
+ },
+ "saved": "2026-11-20",
+ "note": "Published 9:16 video: Lake Atitlán, Copernicus GLO-30 (UTM 15N); the extent of its final GeoTIFF; the defaults of the script"
+}

@@ -1,0 +1,33 @@
+{
+ "format": 1,
+ "day": 28,
+ "technique": "felt_relief",
+ "script": "make_felt_relief.py (published video, Day 28)",
+ "dem": "Iwaki_GSI_DEM10B_UTM54N_10m.tif",
+ "crs": "EPSG:32654",
+ "window": null,
+ "layers": {},
+ "params": {
+  "res": 10.0,
+  "k": 2.0,
+  "g": 0.7,
+  "fear": 0.5,
+  "mu": 0.6,
+  "mu_w": 0.12,
+  "percept_m": 30.0,
+  "surf_m": 10.0,
+  "view_from_az": 315.0,
+  "perspective": true,
+  "cam_d_km": 8.0,
+  "cam_h_m": 250.0,
+  "horizon": 0.8,
+  "band_m": 50.0,
+  "top_margin": 0.12,
+  "water": 1.0,
+  "seed": 28,
+  "peak_name": "Iwaki",
+  "peak_height": 1625.0
+ },
+ "saved": "2026-11-28",
+ "note": "Published 9:16 video: Mount Iwaki, GSI DEM10B (UTM 54N, 10 m), the whole DEM"
+}

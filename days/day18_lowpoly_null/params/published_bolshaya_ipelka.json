@@ -1,0 +1,23 @@
+{
+ "format": 1,
+ "day": 18,
+ "technique": "lowpoly",
+ "script": "make_lowpoly_relief.py (published video, Day 18)",
+ "dem": "Bolshaya_Ipelka_CopDEM2024_UTM57N_30m.tif",
+ "crs": "EPSG:32657",
+ "window": null,
+ "layers": {},
+ "params": {
+  "n_tri": 5000,
+  "tol": 0.01,
+  "sun_az": 315.0,
+  "sun_alt": 40.0,
+  "shade": 0.55,
+  "vex": 1.5,
+  "jitter": 0.025,
+  "seed": 18,
+  "band": 1
+ },
+ "saved": "2026-11-18",
+ "note": "Published 9:16 video: Bolshaya Ipelka (Kamchatka), Copernicus GLO-30 (UTM 57N); the video frames the high ground, palette tundra_d"
+}

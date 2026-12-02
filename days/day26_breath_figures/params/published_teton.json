@@ -1,0 +1,38 @@
+{
+ "format": 1,
+ "day": 26,
+ "technique": "breath",
+ "script": "make_breath_figures_relief.py (published video, Day 26)",
+ "dem": "TetonRange_USGS3DEP_UTM12N_10m_cut.tif",
+ "crs": "EPSG:26912",
+ "window": null,
+ "layers": {},
+ "params": {
+  "sun_az": "auto",
+  "sun_alt": 28.0,
+  "w_exposure": 0.62,
+  "w_elevation": 0.38,
+  "c_min": 0.05,
+  "c_gamma": 1.5,
+  "c_smooth": 8.0,
+  "steps": 90,
+  "r_iso": 18.0,
+  "nuc_density": 120.0,
+  "nuc_front": 0.4,
+  "theta": 62.0,
+  "n_water": 1.33,
+  "strength": 4.5,
+  "ss": 2,
+  "glass": [
+   0.06,
+   0.085,
+   0.115
+  ],
+  "glass_relief": 0.22,
+  "lens_gain": 1.12,
+  "z_factor": 2.0,
+  "seed": 7
+ },
+ "saved": "2026-11-26",
+ "note": "Published 9:16 video: the Teton Range, USGS 3DEP 1/3 arc-second (10 m) DEM, the defaults of the main script, palette ember (of the video); the frame was the map extent in QGIS (not recorded)"
+}

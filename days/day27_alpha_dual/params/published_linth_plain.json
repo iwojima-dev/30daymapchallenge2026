@@ -1,0 +1,50 @@
+{
+ "format": 1,
+ "day": 27,
+ "technique": "dual_network",
+ "script": "make_dual_network_map.py (published video, Day 27)",
+ "dem": "",
+ "crs": "EPSG:32632",
+ "window": [
+  486500.0,
+  5214180.0,
+  505600.0,
+  5238540.0
+ ],
+ "layers": {
+  "roads": {
+   "path": "roads.gpkg"
+  },
+  "rails": {
+   "path": "rails.gpkg"
+  }
+ },
+ "params": {
+  "bg_light": "245, 245, 245",
+  "bg_dark": "25, 25, 25",
+  "light_lo": 120.0,
+  "light_hi": 235.0,
+  "dark_lo": 34.0,
+  "dark_hi": 132.0,
+  "road_depth": 68.0,
+  "rail_lift": 64.0,
+  "road_width_px": 3.6,
+  "rail_width_px": 3.0,
+  "ref_px": 730.0,
+  "supersample": 4,
+  "dash_on": 9.0,
+  "dash_off": 7.0,
+  "tunnel_strength": 0.45,
+  "road_classes": "",
+  "class_field": "highway",
+  "tunnel_field": "tunnel",
+  "azimuths": "225, 270, 315, 360",
+  "altitude": 45.0,
+  "z_factor": 1.0,
+  "stretch_lo": 2.0,
+  "stretch_hi": 98.0,
+  "roads": "roads.gpkg",
+  "rails": "rails.gpkg"
+ },
+ "note": "Linth Plain (Linthebene) with the Walensee, Switzerland; the extent chosen by hand (the whole Walensee, the Weesen junction at the bottom), used as it is (Frame: exact). roads.gpkg: OSM motorways, rails.gpkg: OSM railways, thinned by hand, next to the DEM. The DEM is not recorded: choose it in the dialog."
+}
